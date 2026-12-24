@@ -106,3 +106,27 @@ function greet(): void {
 greet();
 
 //The function prints a message but does not return a value.
+
+
+
+
+
+// These are two ways to define types in TypeScript.
+
+//1 Type Inference
+// Type inference means TypeScript automatically understands the data type from the assigned value.
+
+let fullName = "Mansoor";
+let points = 22;
+let isActive = true;
+
+
+// 2 Explicit Type Annotation
+// Explicit annotation means we manually specify the type of a variable.
+
+
+let weight: number = 22;
+let isstudent: boolean = true;
+
+
+
