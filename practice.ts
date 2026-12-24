@@ -71,3 +71,38 @@ let values: unknown = "Mansoor";
 
 values = 100;
 values = true;
+
+if(typeof values === "string"){
+    console.log(values.toUpperCase());
+    
+}
+
+//3 Never
+// Never represents a value that never occurs.
+//It is commonly used for functions that always throw an error or never finish.
+
+
+// Example : 1 
+function throwError(): never {
+    throw new Error("Something went wrong");
+}
+
+
+//Example - 2
+
+function infiniteLoop(): never {
+    while (true) {
+        console.log("Running");
+    }
+}
+
+//.4 Void
+// Void is used for functions that do not return a meaningful value.
+
+function greet(): void {
+    console.log("Hello Mansoor");
+}
+
+greet();
+
+//The function prints a message but does not return a value.
