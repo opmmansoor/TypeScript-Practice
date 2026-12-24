@@ -130,3 +130,30 @@ let isstudent: boolean = true;
 
 
 
+// Union Types
+// Union type allows a variable to store more than one specified type.
+
+// The symbol used is "|".
+
+let id: string | number;
+
+id = 101;
+id = "STU101";
+
+// id = true; // Error
+
+
+//Union with multiple types
+let valu: string | number | boolean;
+
+valu = "Mansoor";
+valu = 22;
+valu = true;
+
+//Union in functions
+function displayId(id: string | number): void {
+    console.log(id);
+}
+displayId(101);
+displayId("STU101");
+
