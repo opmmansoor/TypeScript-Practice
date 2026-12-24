@@ -43,3 +43,31 @@ let studentName: undefined = undefined;
 let userName: string | undefined;
 
 console.log(userName); // undefined
+
+
+
+//special types in TypeScript.
+
+
+//1 Any
+// Any allows a variable to store any type of data.
+
+let value: any = "Mansoor";
+
+value = 100;
+
+value = true;
+
+value = { name: "Mansoor" };
+
+console.log(value);
+
+
+
+//2 Unknown
+//  Unknown can store any type of value, but we must check its type before using it.
+
+let values: unknown = "Mansoor";
+
+values = 100;
+values = true;
