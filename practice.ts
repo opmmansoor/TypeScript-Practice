@@ -214,3 +214,41 @@ function greets(): void {
 console.log(greets());
 
 
+
+
+
+//Optional and Default Parameters
+
+//1. Optional Parameters
+// Optional parameters are parameters that are not required when calling a function.
+
+// We use ? symbol.
+
+
+function message(name: string, age?: number): void {
+    console.log("Name:", name);
+
+    console.log("Age:", age);
+}
+message("Mansoor");
+message("Ali", 25);
+
+//Both function calls are valid.
+
+
+
+//2. Default Parameters
+// Default parameters have a predefined value when no argument is provided.
+
+
+function messages(name: string, city: string = "Kondotty"): void {
+    console.log(`Hello ${name} from ${city}`);
+}
+messages("Mansoor");
+messages("Ali", "Calicut");
+
+
+
+
+
+
