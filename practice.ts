@@ -157,3 +157,60 @@ function displayId(id: string | number): void {
 displayId(101);
 displayId("STU101");
 
+
+
+//Functions and Type Annotations
+/*
+In TypeScript, we can define types for:
+1. Parameters
+2. Return values
+
+1 Function Parameters
+Definition: Parameters are values received by a function.
+
+*/ 
+
+function add(a: number, b: number) {
+    return a + b;
+}
+
+console.log(add(10, 20));
+
+
+
+//2 Return Type
+/* Return type specifies what type of value a function returns.
+
+Syntax:
+function functionName(): returnType {
+    // code
+}
+*/
+
+function multiple(a: number, b: number): number {
+    return a * b;
+}
+console.log(multiple(5,6));
+
+
+
+function getName(): string {
+    return "Mansoor";
+}
+console.log(getName());
+
+
+
+function isAdult(age: number): boolean {
+    return age >= 18;
+}
+console.log(isAdult(20));
+
+
+
+function greets(): void {
+    console.log("Welcome");
+}
+console.log(greets());
+
+
