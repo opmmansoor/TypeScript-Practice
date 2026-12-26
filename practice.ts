@@ -252,3 +252,52 @@ messages("Ali", "Calicut");
 
 
 
+//Object Types and Type Aliases
+
+//1 Object Types
+// Object types describe the structure of an object and the types of its properties.
+
+let students: {
+    name: string;
+    age: number;
+    isActive: boolean;
+} = {
+    name: "Mansoor",
+    age: 22,
+    isActive: true
+};
+
+
+
+/* 2. Type Aliases
+Definition: Type alias allows us to create a custom name for a type.
+
+We use the type keyword.
+*/
+
+type users = {
+    name: string;
+    age: number;
+    isActive: boolean;
+};
+
+
+//Now we can reuse this type.
+let student1: users = {
+    name: "Mansoor",
+    age: 22,
+    isActive: true
+};
+
+let student2: users = {
+    name: "Ali",
+    age: 20,
+    isActive: false
+};
+
+
+
+
+
+
+
