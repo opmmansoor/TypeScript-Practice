@@ -301,3 +301,47 @@ let student2: users = {
 
 
 
+/*  Optional Properties and Readonly Modifier
+1 Optional Properties
+Optional properties are object properties that are not required.
+
+We use ? symbol. */
+
+type team = {
+    name: string;
+    age: number;
+    email?: string;
+};
+
+const team1: team = {
+    name: "Mansoor",
+    age: 22
+};
+
+const team2: team = {
+    name: "Ali",
+    age: 20,
+    email: "ali@gmail.com"
+};
+
+
+
+/*
+2 Readonly Modifier
+Definition: Readonly prevents a property from being changed after the object is created.
+
+We use the readonly keyword.
+*/
+
+type People = {
+    readonly id: number;
+    name: string;
+};
+
+const people: People = {
+    id: 101,
+    name: "Mansoor"
+};
+
+people.name = "Ali"; // Allowed
+// student.id = 102; // Error
