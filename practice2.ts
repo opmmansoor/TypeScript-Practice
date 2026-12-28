@@ -61,3 +61,49 @@ const user1: User = {
   course: "Web Development",
   mark: 85
 };
+
+
+
+
+/* Typed Arrays & Tuples 
+
+Typed Array?
+An array stores multiple values.
+A typed array means an array that accepts only a specific data type.
+*/
+
+let numbers: number[] = [10, 20, 30, 40];
+
+let names: string[] = [
+  "Mansoor",
+  "Ali",
+  "Ahmed"
+];
+
+
+
+interface Team {
+  name: string;
+  age: number;
+}
+
+const Teams: Team[] = [
+  {
+    name: "Mansoor",
+    age: 22
+  },
+  {
+    name: "Ali",
+    age: 20
+  }
+];
+
+
+//Tuple?
+//A tuple is an array with a fixed structure and specific types at specific positions.
+
+let user: [string, number, boolean] = [
+  "Mansoor",
+  22,
+  true
+];
