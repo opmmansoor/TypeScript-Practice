@@ -145,3 +145,74 @@ console.log(getValue<string>("Mansoor"));
 console.log(getValue<number>(100));
 
 console.log(getValue<boolean>(true));
+
+
+
+
+//Generic Interfaces & Type Aliases
+// [ We can also use generics inside interfaces and type aliases.]
+
+//Generic Interface
+
+interface Box<T> {
+  value: T;
+}
+
+const stringBox: Box<string> = {
+  value: "Hello"
+};
+
+const numberBox: Box<number> = {
+  value: 100
+};
+
+
+
+//Generic Type Alias
+
+type Container<T> = {
+  value: T;
+};
+
+const myContainer: Container<number> = {
+  value: 500
+};
+
+//Aother Example
+
+type ApiResult<T> = {
+  status: number;
+  data: T;
+};
+
+const result: ApiResult<string[]> = {
+  status: 200,
+  data: ["React", "Node.js", "TypeScript"]
+};
+
+
+
+
+//Constraints with extends
+
+//A constraint means setting a rule for which types a generic can accept.
+//Sometimes we don't want a generic to accept every type.
+// We can use extends to restrict it.
+
+
+function getLength<T extends { length: number }>(
+  value: T
+): number {
+  return value.length;
+}
+
+console.log(getLength("Mansoor"));
+console.log(getLength([10, 20, 30]));
+
+
+//T extends { length: number }
+//T must have a length property that is a number.
+
+
+
+
