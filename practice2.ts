@@ -39,3 +39,25 @@ const students1: Students = {
 //- type → Gives a name to any type.
 
 
+/* Extending Interfaces
+Extending means using an existing interface and adding new properties to it.
+One interface can inherit properties from another interface.
+*/
+
+
+interface Person {
+  name: string;
+  age: number;
+}
+
+interface User extends Person {
+  course: string;
+  mark: number;
+}
+
+const user1: User = {
+  name: "Mansoor",
+  age: 22,
+  course: "Web Development",
+  mark: 85
+};
