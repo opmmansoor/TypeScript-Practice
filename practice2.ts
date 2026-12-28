@@ -107,3 +107,41 @@ let user: [string, number, boolean] = [
   22,
   true
 ];
+
+
+
+
+
+//Generic Functions
+// Generic?
+// Generics allow us to write reusable code that works with different data types while maintaining type safety.
+
+//One function can work with different types of data.
+
+
+//Without Generics:
+function getString(value: string): string {
+  return value;
+}
+
+function getNumber(value: number): number {
+  return value;
+}
+
+console.log(getString("Hello"));
+console.log(getNumber(100));
+
+//We need separate functions for different types.
+
+
+
+//Using Generics
+function getValue<T>(value: T): T {
+  return value;
+}
+
+console.log(getValue<string>("Mansoor"));
+
+console.log(getValue<number>(100));
+
+console.log(getValue<boolean>(true));
