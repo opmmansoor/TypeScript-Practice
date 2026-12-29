@@ -324,3 +324,42 @@ const marks: StudentMarks = {
 };
 
 
+
+
+
+//ReturnType & Parameters
+//These utility types help us get types from existing functions.
+
+//ReturnType
+//ReturnType extracts the return type of a function.
+
+function getStaff() {
+  return {
+    name: "Mansoor",
+    age: 22
+  };
+}
+
+type Staff = ReturnType<typeof getStaff>;
+
+
+
+
+//Parameters
+//Parameters extracts the parameter types of a function as a tuple.
+
+
+function createUser(
+  name: string,
+  age: number,
+  isActive: boolean
+) {
+  return {
+    name,
+    age,
+    isActive
+  };
+}
+
+type UserParams = Parameters<typeof createUser>;
+
