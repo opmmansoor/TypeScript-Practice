@@ -216,3 +216,111 @@ console.log(getLength([10, 20, 30]));
 
 
 
+
+//Utility Types – Partial, Required, Readonly
+
+//[ Utility types are built-in TypeScript tools.
+//They help us modify existing types without creating a completely new type.]
+
+
+//1. Partial
+// Partial makes all properties optional.
+
+interface Member {
+  name: string;
+  age: number;
+  course: string;
+}
+
+const member: Partial<Member> = {
+  name: "Mansoor"
+};
+
+
+//2. Required
+//Required makes all optional properties mandatory.
+
+interface Worker {
+  name?: string;
+  age?: number;
+}
+
+const worker: Required<Worker> = {
+  name: "Mansoor",
+  age: 22
+};
+
+
+//3.Readonly
+//Readonly prevents changing properties after creating the object.
+interface Product {
+  name: string;
+  price: number;
+}
+
+const product: Readonly<Product> = {
+  name: "Laptop",
+  price: 50000
+};
+
+console.log(product.name);
+
+// Error
+//product.price = 60000;
+
+
+//4. Pick
+//Pick selects only the properties we need from an existing type.
+
+
+interface Receiver {
+  id: number;
+  name: string;
+  age: number;
+  email: string;
+}
+
+type ReceiverInfo = Pick<Receiver, "name" | "email">;
+
+const reciever: ReceiverInfo = {
+  name: "Mansoor",
+  email: "mansoor@gmail.com"
+};
+
+
+
+
+//5. Omit
+//Omit removes selected properties from an existing type.
+
+interface Player {
+  id: number;
+  name: string;
+  email: string;
+  password: string;
+}
+
+type PublicPlayer = Omit<Player, "password">;
+
+const player: PublicPlayer = {
+  id: 1,
+  name: "Mansoor",
+  email: "mansoor@gmail.com"
+};
+
+
+
+
+//6. Record
+//Record creates an object type with specific keys and value types.
+
+
+type StudentMarks = Record<string, number>;
+
+const marks: StudentMarks = {
+  Maths: 90,
+  English: 85,
+  Science: 95
+};
+
+
