@@ -285,3 +285,45 @@ function makeSound(animal: DOG | Cat) {
 makeSound(new DOG());
 makeSound(new Cat());
 
+
+
+
+//Discriminated Unions
+//It is a combination of multiple types that share a common property called a discriminant.
+
+type CashPayment = {
+  type: "cash";
+  amount: number;
+};
+
+type CardPayment = {
+  type: "card";
+  amount: number;
+  cardNumber: string;
+};
+
+type Payment = CashPayment | CardPayment;
+
+
+//create a function:
+
+function processPayment(payment: Payment) {
+  if (payment.type === "cash") {
+    console.log("Cash payment:", payment.amount);
+  } else {
+    console.log("Card payment:", payment.cardNumber);
+  }
+}
+
+//Call the function:
+
+processPayment({
+  type: "cash",
+  amount: 500
+});
+
+processPayment({
+  type: "card",
+  amount: 1000,
+  cardNumber: "123456"
+});
