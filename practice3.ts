@@ -112,3 +112,39 @@ console.log(women.id);
 // women.id = 102;
 
 
+
+
+
+//Constructor Shorthand
+// Normally, we write properties and assign values inside the constructor.
+// But TypeScript provides a shortcut called Constructor Shorthand.
+
+
+//Normal method
+
+class Team {
+  name: string;
+  age: number;
+
+  constructor(name: string, age: number) {
+    this.name = name;
+    this.age = age;
+  }
+}
+
+
+
+//Constructor shorthand
+class Helper {
+  constructor(
+    public name: string,
+    public age: number
+  ) {}
+}
+
+const helper = new Helper("Mansoor", 22);
+
+console.log(helper.name);
+console.log(helper.age);
+
+
