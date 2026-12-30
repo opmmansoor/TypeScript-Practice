@@ -212,3 +212,76 @@ enum OrderStatus {
 let status: OrderStatus = OrderStatus.Pending;
 
 console.log(status);
+
+
+
+
+
+//Const Enums
+//A const enum is similar to a normal enum, but TypeScript can replace enum references with their actual values during compilation.
+
+
+const enum Direction {
+  Up = "UP",
+  Down = "DOWN",
+  Left = "LEFT",
+  Right = "RIGHT"
+}
+
+let move: Direction = Direction.Up;
+
+console.log(move);
+
+
+
+
+
+// typeof & instanceof Guards
+
+// These are used to check the type of a value before using it.
+// They help TypeScript understand the correct type. This process is called Type Narrowing.
+
+
+//typeof Guard
+// typeof checks primitive types.
+
+function printValue(value: string | number) {
+  if (typeof value === "string") {
+    console.log(value.toUpperCase());
+  } else {
+    console.log(value.toFixed(2));
+  }
+}
+
+printValue("mansoor");
+printValue(25.567);
+
+
+
+//instanceof Guard
+//instanceof checks whether an object belongs to a particular class.
+
+
+class DOG {
+  bark() {
+    console.log("Woof!");
+  }
+}
+
+class Cat {
+  meow() {
+    console.log("Meow!");
+  }
+}
+
+function makeSound(animal: DOG | Cat) {
+  if (animal instanceof DOG) {
+    animal.bark();
+  } else {
+    animal.meow();
+  }
+}
+
+makeSound(new DOG());
+makeSound(new Cat());
+
