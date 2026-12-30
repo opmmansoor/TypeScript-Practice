@@ -177,5 +177,38 @@ dog.move();
 
 
 
+//Numeric & String Enums
+
+//Enum means Enumeration.
+//It is used to define a group of named constant values.
 
 
+//Numeric Enum
+//Enum values are numbers by default, starting from 0.
+
+
+enum Status {
+  Pending,
+  Processing,
+  Completed
+}
+
+console.log(Status.Pending);
+console.log(Status.Processing);
+console.log(Status.Completed);
+
+
+
+
+//String Enum
+//String enums use string values.
+
+enum OrderStatus {
+  Pending = "PENDING",
+  Processing = "PROCESSING",
+  Completed = "COMPLETED"
+}
+
+let status: OrderStatus = OrderStatus.Pending;
+
+console.log(status);
