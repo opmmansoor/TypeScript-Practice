@@ -148,3 +148,34 @@ console.log(helper.name);
 console.log(helper.age);
 
 
+
+
+//Abstract Classes
+//An abstract class is a parent class that cannot create objects directly.
+//It is designed to be inherited by child classes.
+
+
+abstract class Animal {
+  abstract makeSound(): void;
+
+  move() {
+    console.log("Animal is moving");
+  }
+}
+
+class Dog extends Animal {
+  makeSound() {
+    console.log("Dog says: Woof!");
+  }
+}
+
+const dog = new Dog();
+
+dog.makeSound();
+dog.move();
+
+
+
+
+
+
