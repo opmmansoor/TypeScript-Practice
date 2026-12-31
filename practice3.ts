@@ -381,3 +381,21 @@ displayPerson({
 
 
 
+//Type Assertions with as
+
+//Type assertion tells TypeScript to treat a value as a particular type.
+// We use the "as" keyword.
+
+let value: unknown = "Hello TypeScript";
+let result = (value as string).toUpperCase();
+
+console.log(result);
+
+
+
+//Non-null Assertion Operator !
+//  The ! operator tells TypeScript:  "This value is not null or undefined."
+
+let username: string | null = "Mansoor";
+
+console.log(username!.toUpperCase());
