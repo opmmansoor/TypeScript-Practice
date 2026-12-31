@@ -327,3 +327,57 @@ processPayment({
   amount: 1000,
   cardNumber: "123456"
 });
+
+
+
+
+//Custom Type Guard Functions – is Keyword
+//A custom type guard is a function that checks whether a value belongs to a particular type.
+
+// use the is keyword in its return type.
+
+type Members = {
+  name: string;
+  age: number;
+};
+
+type Teacher = {
+  name: string;
+  subject: string;
+};
+
+
+//Create a custom type guard:
+
+function isMembers(person: Members | Teacher): person is Members {
+  return "age" in person;
+}
+
+
+//Use it 
+
+function displayPerson(person: Members | Teacher){
+    if (isMembers(person)) {
+        console.log("Members age", person.age);
+  } else {
+    console.log("Teacher subject:", person.subject);
+  };
+
+}
+
+//call
+
+displayPerson({
+  name: "Mansoor",
+  age: 22
+});
+
+displayPerson({
+  name: "Ali",
+  subject: "English"
+});
+
+
+
+
+
